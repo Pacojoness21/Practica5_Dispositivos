@@ -3093,3 +3093,47 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.11.24-13.49.57:676][503]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
 [2026.11.24-13.49.57:676][503]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
 [2026.11.24-13.49.57:709][503]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/SourceControl/UncontrolledChangelists.json
+[2026.11.24-13.50.34:949][756]LogShaderCompilers: Display: ================================================
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Total job queries 3076, among them cache hits 742 (24.12%), DDC hits 2184 (71.00%), Duplicates 145 (4.71%)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Tracking 2189 distinct input hashes that result in 1443 distinct outputs (65.92%)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: RAM used: 16,62 MiB of 819,20 MiB budget. Usage: 2.03%
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Shaders Compiled: 5
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Jobs assigned 5, completed 5 (100%)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Average time worker was idle: 390.58 s
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Time job spent in pending queue: average 0.04 s, longest 0.11 s
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Job execution time: average 0.59 s, max 1.60 s
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Job life time (pending + execution): average 0.63 s, max 1.66
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Shader code size: total 46,297 KiB, numShaders 5, average 9,259 KiB, min 7,523 KiB, max 11,66 KiB
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 2.90 s
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Jobs were issued in 5 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Average processing rate: 1.72 jobs/sec
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Total thread time: 1,427 s
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Total thread preprocess time: 57,448 s
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Percentage time preprocessing: 4026.03%
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Effective parallelization: 0.49 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.061448
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    1 times, average 0.82 sec, max 0.82 sec, min 0.82 sec)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled    1 times, average 0.18 sec, max 0.18 sec, min 0.18 sec)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy (compiled    2 times, average 0.15 sec, max 0.16 sec, min 0.14 sec)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display:                                                  FHitProxyVS (compiled    1 times, average 0.12 sec, max 0.12 sec, min 0.12 sec)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display:                                 TVirtualTexturePSWorldHeight (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 57.54% of total time (compiled    1 times, average 0.82 sec, max 0.82 sec, min 0.82 sec)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 21.18% of total time (compiled    2 times, average 0.15 sec, max 0.16 sec, min 0.14 sec)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 12.61% of total time (compiled    1 times, average 0.18 sec, max 0.18 sec, min 0.18 sec)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display:                                                  FHitProxyVS - 8.67% of total time (compiled    1 times, average 0.12 sec, max 0.12 sec, min 0.12 sec)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display:                                    TShadowDepthPSOutputDepth - 0.00% of total time (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: === Material stats ===
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Materials Translated:    203
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Material Total Translate Time: 0.24 s
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Material Translation Only: 0.10 s (40%)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.11.24-13.50.34:950][756]LogShaderCompilers: Display: ================================================
+[2026.11.24-13.51.20:237][643]LogStreaming: Display: FlushAsyncLoading(1412): 1 QueuedPackages, 0 AsyncPackages
+[2026.11.24-13.51.31:224][815]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1692.264526
+[2026.11.24-13.51.31:480][819]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.24-13.51.31:480][819]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1692.457153, Update Interval: 313.577698
