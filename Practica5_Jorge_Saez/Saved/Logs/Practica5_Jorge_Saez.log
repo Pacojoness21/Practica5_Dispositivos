@@ -3009,3 +3009,87 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.11.24-13.30.00:688][ 29]LogSlate: Window 'Project Settings' being destroyed
 [2026.11.24-13.30.00:694][ 29]LogSlate: Window 'Project Settings' being destroyed
 [2026.11.24-13.30.05:933][323]LogUObjectHash: Compacting FUObjectHashTables data took   0.78ms
+[2026.11.24-13.32.34:595][878]LogShaderCompilers: Display: ================================================
+[2026.11.24-13.32.34:595][878]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.11.24-13.32.34:595][878]LogShaderCompilers: Display: Total job queries 3060, among them cache hits 737 (24.08%), DDC hits 2177 (71.14%), Duplicates 145 (4.74%)
+[2026.11.24-13.32.34:595][878]LogShaderCompilers: Display: Tracking 2178 distinct input hashes that result in 1436 distinct outputs (65.93%)
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: RAM used: 16,58 MiB of 819,20 MiB budget. Usage: 2.02%
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Shaders Compiled: 1
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Jobs assigned 1, completed 1 (100%)
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Time job spent in pending queue: average 0.06 s, longest 0.06 s
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Job execution time: average 1.60 s, max 1.60 s
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Job life time (pending + execution): average 1.66 s, max 1.66
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Shader code size: total 11,66 KiB, numShaders 1, average 11,66 KiB, min 11,66 KiB, max 11,66 KiB
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 1.66 s
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Jobs were issued in 1 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Average processing rate: 0.60 jobs/sec
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Total thread time: 0,821 s
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Total thread preprocess time: 57,196 s
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Percentage time preprocessing: 6965.69%
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Effective parallelization: 0.50 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.061889
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    1 times, average 0.82 sec, max 0.82 sec, min 0.82 sec)
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display:                     TVirtualTextureVSBaseColorNormalSpecular (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display:                                       TShadowDepthPSCombined (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display:                                   TVirtualTexturePSBaseColor (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display:                                    TShadowDepthPSOutputDepth (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 100.00% of total time (compiled    1 times, average 0.82 sec, max 0.82 sec, min 0.82 sec)
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display:                                       TShadowDepthPSCombined - 0.00% of total time (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.11.24-13.32.34:638][878]LogShaderCompilers: Display:                                   TVirtualTexturePSBaseColor - 0.00% of total time (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.11.24-13.32.34:639][878]LogShaderCompilers: Display:                                    TShadowDepthPSOutputDepth - 0.00% of total time (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.11.24-13.32.34:639][878]LogShaderCompilers: Display:                                 TVirtualTextureVSWorldHeight - 0.00% of total time (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.11.24-13.32.34:639][878]LogShaderCompilers: Display: === Material stats ===
+[2026.11.24-13.32.34:639][878]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.11.24-13.32.34:639][878]LogShaderCompilers: Display: Materials Translated:    203
+[2026.11.24-13.32.34:639][878]LogShaderCompilers: Display: Material Total Translate Time: 0.24 s
+[2026.11.24-13.32.34:639][878]LogShaderCompilers: Display: Material Translation Only: 0.10 s (40%)
+[2026.11.24-13.32.34:639][878]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.11.24-13.32.34:639][878]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.11.24-13.32.34:639][878]LogShaderCompilers: Display: ================================================
+[2026.11.24-13.34.46:270][274]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 687.308228
+[2026.11.24-13.34.47:271][277]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.24-13.34.47:271][277]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 687.974915, Update Interval: 357.213043
+[2026.11.24-13.40.51:972][371]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1053.010010
+[2026.11.24-13.40.52:971][373]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.24-13.40.52:973][373]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1053.676758, Update Interval: 301.919006
+[2026.11.24-13.46.04:362][307]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1365.400024
+[2026.11.24-13.46.05:361][311]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.24-13.46.05:361][311]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1366.066528, Update Interval: 302.856537
+[2026.11.24-13.49.13:246][531]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumGeometrySegments changed: current: 768 - new: 1280
+[2026.11.24-13.49.50:678][379]Cmd: STAT FPS
+[2026.11.24-13.49.51:241][405]Cmd: STAT Unit
+[2026.11.24-13.49.56:404][503]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.24-13.49.56:548][503]LogFileHelpers: Saving Map: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo
+[2026.11.24-13.49.56:554][503]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo] ([1] browsable assets)...
+[2026.11.24-13.49.56:554][503]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo]
+[2026.11.24-13.49.56:614][503]LogUObjectHash: Compacting FUObjectHashTables data took   0.96ms
+[2026.11.24-13.49.57:534][503]LogSavePackage: Moving output files for package: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo
+[2026.11.24-13.49.57:536][503]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/L_MafiaBarn_DemoD54D0A39450C33CEF0EC5EB660987F45.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Content/MafiaBarnPack/Maps/L_MafiaBarn_Demo.umap'
+[2026.11.24-13.49.57:581][503]LogFileHelpers: InternalPromptForCheckoutAndSave took 1.17 sec
+[2026.11.24-13.49.57:667][503]LogContentValidation: Enabled validators:
+[2026.11.24-13.49.57:668][503]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.24-13.49.57:668][503]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.11.24-13.49.57:668][503]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.24-13.49.57:668][503]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.24-13.49.57:668][503]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.24-13.49.57:668][503]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.24-13.49.57:668][503]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.24-13.49.57:669][503]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.11.24-13.49.57:669][503]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.11.24-13.49.57:669][503]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.11.24-13.49.57:670][503]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.11.24-13.49.57:675][503]AssetCheck: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo Validating asset
+[2026.11.24-13.49.57:676][503]LogContentValidation: Validated asset counts for 9 validators:
+[2026.11.24-13.49.57:676][503]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.11.24-13.49.57:676][503]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.11.24-13.49.57:676][503]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.11.24-13.49.57:676][503]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.11.24-13.49.57:676][503]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.11.24-13.49.57:676][503]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.11.24-13.49.57:676][503]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.11.24-13.49.57:676][503]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.11.24-13.49.57:676][503]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.11.24-13.49.57:709][503]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/SourceControl/UncontrolledChangelists.json
