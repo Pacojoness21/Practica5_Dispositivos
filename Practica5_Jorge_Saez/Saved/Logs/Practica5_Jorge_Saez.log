@@ -4158,3 +4158,570 @@ Stack:
 [2026.11.30-20.03.34:003][826]LogSlate: Window 'Content Browser' being destroyed
 [2026.11.30-20.03.43:173][165]LogSlate: Window 'Statistics' being destroyed
 [2026.11.30-20.03.43:181][165]LogSlate: Window 'Statistics' being destroyed
+[2026.11.30-20.04.36:375][550]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.30-20.04.36:402][550]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.11.30-20.04.36:405][550]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.30-20.04.36:423][550]LogOnline: OSS: Created online subsystem instance for: NULL
+[2026.11.30-20.04.36:423][550]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for type [NULL]
+[2026.11.30-20.04.36:426][550]LogPlayLevel: Creating play world package: /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo
+[2026.11.30-20.04.36:460][550]LogPlayLevel: PIE: StaticDuplicateObject took: (0.035488s)
+[2026.11.30-20.04.36:461][550]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo.L_MafiaBarn_Demo to /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo.L_MafiaBarn_Demo (0.035587s)
+[2026.11.30-20.04.36:814][550]LogUObjectHash: Compacting FUObjectHashTables data took   0.66ms
+[2026.11.30-20.04.36:823][550]LogChaosDD: Creating Chaos Debug Draw Scene for world L_MafiaBarn_Demo
+[2026.11.30-20.04.36:828][550]LogPlayLevel: PIE: World Init took: (0.005389s)
+[2026.11.30-20.04.36:828][550]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2026.11.30-20.04.36:828][550]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.11.30-20.04.36:829][550]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.30-20.04.36:829][550]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.30-20.04.36:829][550]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.30-20.04.36:829][550]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.30-20.04.36:829][550]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.30-20.04.36:829][550]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.30-20.04.36:829][550]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.30-20.04.36:829][550]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.30-20.04.36:829][550]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.30-20.04.36:829][550]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.30-20.04.36:829][550]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.30-20.04.36:830][550]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.11.30-20.04.36:835][550]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Altavoces (Realtek(R) Audio)'
+[2026.11.30-20.04.36:836][550]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Varios micrófonos (Realtek(R) Audio)'
+[2026.11.30-20.04.36:837][550]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Altavoces (Realtek(R) Audio)'
+[2026.11.30-20.04.36:837][550]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Varios micrófonos (Realtek(R) Audio)'
+[2026.11.30-20.04.36:838][550]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Altavoces (Realtek(R) Audio)'
+[2026.11.30-20.04.36:839][550]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Varios micrófonos (Realtek(R) Audio)'
+[2026.11.30-20.04.36:844][550]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.11.30-20.04.36:844][550]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.11.30-20.04.36:844][550]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.11.30-20.04.36:848][550]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.30-20.04.36:858][550]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.30-20.04.36:858][550]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.30-20.04.36:858][550]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.11.30-20.04.36:858][550]LogAudioMixer: Display: Using Audio Hardware Device Altavoces (Realtek(R) Audio)
+[2026.11.30-20.04.36:858][550]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.30-20.04.36:858][550]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.30-20.04.36:858][550]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.30-20.04.36:859][550]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2026.11.30-20.04.36:862][550]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2026.11.30-20.04.36:864][550]LogInit: FAudioDevice initialized with ID 2.
+[2026.11.30-20.04.36:865][550]LogAudio: Display: Audio Device (ID: 2) registered with world 'L_MafiaBarn_Demo'.
+[2026.11.30-20.04.36:865][550]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 2
+[2026.11.30-20.04.36:872][550]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-20.04.36:882][550]LogStreaming: Display: FlushAsyncLoading(490): 1 QueuedPackages, 0 AsyncPackages
+[2026.11.30-20.04.37:900][550]LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [SkinnedAsset] anyway! RequiredMemory = 0.000 MiB + 4608.000 MiB, MemoryLimit = 3136.125 MiB 
+[2026.11.30-20.04.37:901][550]LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [SkinnedAsset] anyway! RequiredMemory = 0.000 MiB + 4608.000 MiB, MemoryLimit = 3136.128906 MiB 
+[2026.11.30-20.04.37:966][550]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.11.30-20.04.37:974][550]LogWorld: Bringing World /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo.L_MafiaBarn_Demo up for play (max tick rate 60) at 2026.11.30-21.04.37
+[2026.11.30-20.04.37:975][550]LogWorld: Bringing up level for play took: 0.009586
+[2026.11.30-20.04.37:980][550]LogOnline: OSS: Created online subsystem instance for: :Context_5
+[2026.11.30-20.04.37:990][550]LogWindows: WindowsPlatformFeatures enabled
+[2026.11.30-20.04.37:992][550]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.11.30-20.04.37:994][550]LogModuleManager: InternalLoadLibrary: 'Voice' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Voice.dll')
+[2026.11.30-20.04.37:995][550]LogModuleManager: InternalLoadLibrary: 'MovieSceneCapture' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MovieSceneCapture.dll')
+[2026.11.30-20.04.38:075][550]PIE: Server logged in
+[2026.11.30-20.04.38:078][550]PIE: Play in editor total start time 1,681 seconds.
+[2026.11.30-20.04.38:174][550]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.04.38:217][551]LogCharacterMovement: Warning: GetSimulationTimeStep() - Max iterations 8 hit while remaining time 0.073847 > MaxSimulationTimeStep (0.050) for 'BP_FirstPersonCharacter_C_0', movement 'Walking'
+[2026.11.30-20.04.41:442][551]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.11.30-20.04.47:553][707]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-20.04.47:553][707]LogWorld: BeginTearingDown for /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo
+[2026.11.30-20.04.47:555][707]LogWorld: UWorld::CleanupWorld for L_MafiaBarn_Demo, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-20.04.47:558][707]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.04.47:562][707]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.30-20.04.47:570][707]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.04.47:605][707]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-20.04.47:610][707]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 2
+[2026.11.30-20.04.47:618][707]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=2, StreamState=4
+[2026.11.30-20.04.47:625][707]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.11.30-20.04.47:650][707]LogUObjectHash: Compacting FUObjectHashTables data took   0.95ms
+[2026.11.30-20.04.47:696][707]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.04.47:740][708]LogPlayLevel: Display: Destroying online subsystem :Context_5
+[2026.11.30-20.04.53:789][996]LogSwarmInterface: [OpenConnection] Registering TCP channel ...
+[2026.11.30-20.04.53:795][996]LogSwarmInterface: [OpenConnection] Connecting to agent ...
+[2026.11.30-20.04.53:795][996]LogSwarmInterface: [TryOpenConnection] Testing the Agent
+[2026.11.30-20.04.53:796][996]LogSwarmInterface: [TryOpenConnection] Opening Connection to Agent
+[2026.11.30-20.04.53:796][996]LogSwarmInterface: [TryOpenConnection] Local Process ID is 17736
+[2026.11.30-20.04.58:368][996]LogStaticLightingSystem: Running Lightmass w/ ImmediateImport mode ENABLED
+[2026.11.30-20.04.58:368][996]LogStaticLightingSystem: Running Lightmass w/ ImmediateProcess mode ENABLED
+[2026.11.30-20.04.58:368][996]LogStaticLightingSystem: Running Lightmass w/ Sorting mode ENABLED
+[2026.11.30-20.04.58:368][996]LogStaticLightingSystem: Running Lightmass w/ Mapping paddings ENABLED
+[2026.11.30-20.04.58:368][996]LogStaticLightingSystem: Running Lightmass w/ Mapping debug paddings DISABLED
+[2026.11.30-20.04.58:867][996]LogEditorBuildUtils: Build time 0:05
+[2026.11.30-20.04.59:673][  7]LogUObjectHash: Compacting FUObjectHashTables data took   0.68ms
+[2026.11.30-20.05.17:737][969]LightingResults: Warning: SM_SM_Vigas2 Object has overlapping UVs.
+[2026.11.30-20.05.17:737][969]LightingResults: SM_SM_Vigas2 Lightmap UV are overlapping by 11.9%. Please adjust content - Enable Error Coloring to visualize.
+[2026.11.30-20.05.18:589][  4]LogUObjectHash: Compacting FUObjectHashTables data took   0.42ms
+[2026.11.30-20.05.18:593][  4]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo] ([2] browsable assets)...
+[2026.11.30-20.05.18:593][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo]
+[2026.11.30-20.05.19:007][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_Auto2
+[2026.11.30-20.05.19:010][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/L_MafiaBarn_Demo_Auto21052DC1B411A1C242DF844BA7D12311B.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_Auto2.umap'
+[2026.11.30-20.05.19:018][  4]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo' took 0.469
+[2026.11.30-20.05.19:018][  4]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.469
+[2026.11.30-20.05.19:020][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_PropsSet_ARM] ([1] browsable assets)...
+[2026.11.30-20.05.19:023][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_PropsSet_ARM.T_PropsSet_ARM]
+[2026.11.30-20.05.19:023][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_PropsSet_ARM]
+[2026.11.30-20.05.19:030][  4]LogStreaming: Display: FlushAsyncLoading(491): 1 QueuedPackages, 0 AsyncPackages
+[2026.11.30-20.05.19:059][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_PropsSet_ARM_Auto2
+[2026.11.30-20.05.19:059][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_PropsSet_ARM_Auto2907168F54C4A4A92520542836759E968.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_PropsSet_ARM_Auto2.uasset'
+[2026.11.30-20.05.19:061][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_PropsSet_C] ([1] browsable assets)...
+[2026.11.30-20.05.19:064][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_PropsSet_C.T_PropsSet_C]
+[2026.11.30-20.05.19:064][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_PropsSet_C]
+[2026.11.30-20.05.19:099][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_PropsSet_C_Auto2
+[2026.11.30-20.05.19:100][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_PropsSet_C_Auto29C80527747BD2438DD9704A7423F995B.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_PropsSet_C_Auto2.uasset'
+[2026.11.30-20.05.19:103][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_PropsSet_N] ([1] browsable assets)...
+[2026.11.30-20.05.19:106][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_PropsSet_N.T_PropsSet_N]
+[2026.11.30-20.05.19:106][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_PropsSet_N]
+[2026.11.30-20.05.19:145][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_PropsSet_N_Auto2
+[2026.11.30-20.05.19:145][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_PropsSet_N_Auto21C6EB46D4ACB4AAF1352E1803B088261.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_PropsSet_N_Auto2.uasset'
+[2026.11.30-20.05.19:149][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_BrokenCar_ARM] ([1] browsable assets)...
+[2026.11.30-20.05.19:151][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_BrokenCar_ARM.T_BrokenCar_ARM]
+[2026.11.30-20.05.19:152][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_BrokenCar_ARM]
+[2026.11.30-20.05.19:179][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_BrokenCar_ARM_Auto2
+[2026.11.30-20.05.19:179][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_BrokenCar_ARM_Auto209BD5EE54B99238E91EB04A5C7427EDC.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_BrokenCar_ARM_Auto2.uasset'
+[2026.11.30-20.05.19:183][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_BrokenCar_C] ([1] browsable assets)...
+[2026.11.30-20.05.19:188][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_BrokenCar_C.T_BrokenCar_C]
+[2026.11.30-20.05.19:188][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_BrokenCar_C]
+[2026.11.30-20.05.19:213][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_BrokenCar_C_Auto2
+[2026.11.30-20.05.19:213][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_BrokenCar_C_Auto21D0076CB40C65FC55F0A409BC8C6BAD3.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_BrokenCar_C_Auto2.uasset'
+[2026.11.30-20.05.19:215][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_BrokenCar_N] ([1] browsable assets)...
+[2026.11.30-20.05.19:219][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_BrokenCar_N.T_BrokenCar_N]
+[2026.11.30-20.05.19:219][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_BrokenCar_N]
+[2026.11.30-20.05.19:243][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_BrokenCar_N_Auto2
+[2026.11.30-20.05.19:244][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_BrokenCar_N_Auto217B706AD4BB67BC8D6D88D813017AA2A.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_BrokenCar_N_Auto2.uasset'
+[2026.11.30-20.05.19:246][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_Workbench_ARM] ([1] browsable assets)...
+[2026.11.30-20.05.19:248][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_Workbench_ARM.T_Workbench_ARM]
+[2026.11.30-20.05.19:248][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_Workbench_ARM]
+[2026.11.30-20.05.19:281][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_Workbench_ARM_Auto2
+[2026.11.30-20.05.19:281][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_Workbench_ARM_Auto257E5398E4C5336779C1246AB1D9983A4.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_Workbench_ARM_Auto2.uasset'
+[2026.11.30-20.05.19:284][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_Workbench_C] ([1] browsable assets)...
+[2026.11.30-20.05.19:286][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_Workbench_C.T_Workbench_C]
+[2026.11.30-20.05.19:287][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_Workbench_C]
+[2026.11.30-20.05.19:325][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_Workbench_C_Auto2
+[2026.11.30-20.05.19:325][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_Workbench_C_Auto2786979FB4C1AEFD498025E93D606C5CF.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_Workbench_C_Auto2.uasset'
+[2026.11.30-20.05.19:327][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_Workbench_N] ([1] browsable assets)...
+[2026.11.30-20.05.19:330][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_Workbench_N.T_Workbench_N]
+[2026.11.30-20.05.19:330][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_Workbench_N]
+[2026.11.30-20.05.19:379][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_Workbench_N_Auto2
+[2026.11.30-20.05.19:379][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_Workbench_N_Auto221254AF74D1733AA65DC5D98CCEA8F39.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_Workbench_N_Auto2.uasset'
+[2026.11.30-20.05.19:381][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_PressMachine_ARM] ([1] browsable assets)...
+[2026.11.30-20.05.19:388][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_PressMachine_ARM.T_PressMachine_ARM]
+[2026.11.30-20.05.19:388][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_PressMachine_ARM]
+[2026.11.30-20.05.19:440][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_PressMachine_ARM_Auto2
+[2026.11.30-20.05.19:440][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_PressMachine_ARM_Auto28EE8BC574D997D21529C37BAA57AF787.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_PressMachine_ARM_Auto2.uasset'
+[2026.11.30-20.05.19:443][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_PressMachine_C] ([1] browsable assets)...
+[2026.11.30-20.05.19:502][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_PressMachine_C.T_PressMachine_C]
+[2026.11.30-20.05.19:502][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_PressMachine_C]
+[2026.11.30-20.05.19:534][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_PressMachine_C_Auto2
+[2026.11.30-20.05.19:534][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_PressMachine_C_Auto20E5AA7BA4A43C00C96D9109E004BD2B8.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_PressMachine_C_Auto2.uasset'
+[2026.11.30-20.05.19:537][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_PressMachine_N] ([1] browsable assets)...
+[2026.11.30-20.05.19:557][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_PressMachine_N.T_PressMachine_N]
+[2026.11.30-20.05.19:557][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_PressMachine_N]
+[2026.11.30-20.05.19:588][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_PressMachine_N_Auto2
+[2026.11.30-20.05.19:588][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_PressMachine_N_Auto21E0739E74E61A86C5AD6E9836E32D670.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_PressMachine_N_Auto2.uasset'
+[2026.11.30-20.05.19:592][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_ARM] ([1] browsable assets)...
+[2026.11.30-20.05.19:596][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_ARM.T_2_PropsSet_ARM]
+[2026.11.30-20.05.19:596][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_ARM]
+[2026.11.30-20.05.19:635][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_ARM_Auto2
+[2026.11.30-20.05.19:635][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_2_PropsSet_ARM_Auto24956F5C048875339B320E7869FC44DEA.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_ARM_Auto2.uasset'
+[2026.11.30-20.05.19:638][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_C] ([1] browsable assets)...
+[2026.11.30-20.05.19:640][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_C.T_2_PropsSet_C]
+[2026.11.30-20.05.19:640][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_C]
+[2026.11.30-20.05.19:675][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_C_Auto2
+[2026.11.30-20.05.19:675][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_2_PropsSet_C_Auto25312B2C74266940882A2DE9CB23B2526.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_C_Auto2.uasset'
+[2026.11.30-20.05.19:676][  4]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_N] ([1] browsable assets)...
+[2026.11.30-20.05.19:679][  4]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_N.T_2_PropsSet_N]
+[2026.11.30-20.05.19:679][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_N]
+[2026.11.30-20.05.19:725][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_N_Auto2
+[2026.11.30-20.05.19:725][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/T_2_PropsSet_N_Auto2449E34FF453F0AECD7723A8F3369677F.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_N_Auto2.uasset'
+[2026.11.30-20.05.19:727][  4]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Megascans/3D/Nordic_Mossy_Ground_vi2ldcomw/Medium/vi2ldcomw_tier_2/Materials/MI_vi2ldcomw] ([1] browsable assets)...
+[2026.11.30-20.05.19:727][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/3D/Nordic_Mossy_Ground_vi2ldcomw/Medium/vi2ldcomw_tier_2/Materials/MI_vi2ldcomw]
+[2026.11.30-20.05.19:741][  4]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Megascans/3D/Nordic_Mossy_Ground_vi2ldcomw/Medium/vi2ldcomw_tier_2/Materials/MI_vi2ldcomw_Auto2
+[2026.11.30-20.05.19:741][  4]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/MI_vi2ldcomw_Auto202154CF74C7717A65C141EBA5184F0E3.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/Fab/Megascans/3D/Nordic_Mossy_Ground_vi2ldcomw/Medium/vi2ldcomw_tier_2/Materials/MI_vi2ldcomw_Auto2.uasset'
+[2026.11.30-20.05.19:744][  4]LogFileHelpers: Auto-saving content packages took 0.726
+[2026.11.30-20.05.23:917][177]LightingResults: Warning: SM_Techo1 Object has overlapping UVs.
+[2026.11.30-20.05.23:917][177]LightingResults: SM_Techo1 Lightmap UV are overlapping by 50.0%. Please adjust content - Enable Error Coloring to visualize.
+[2026.11.30-20.05.24:097][185]LightingResults: Warning: SM_Techo2 Object has overlapping UVs.
+[2026.11.30-20.05.24:097][185]LightingResults: SM_Techo2 Lightmap UV are overlapping by 50.0%. Please adjust content - Enable Error Coloring to visualize.
+[2026.11.30-20.05.28:747][396]LightingResults: Warning: SM_Techo4 Object has overlapping UVs.
+[2026.11.30-20.05.28:747][396]LightingResults: SM_Techo4 Lightmap UV are overlapping by 50.0%. Please adjust content - Enable Error Coloring to visualize.
+[2026.11.30-20.05.36:041][699]LogShaderCompilers: Display: ================================================
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Total job queries 2978, among them cache hits 702 (23.57%), DDC hits 1168 (39.22%), Duplicates 374 (12.56%)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Tracking 1902 distinct input hashes that result in 1342 distinct outputs (70.56%)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: RAM used: 17,26 MiB of 819,20 MiB budget. Usage: 2.11%
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Shaders Compiled: 734
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Jobs assigned 734, completed 734 (100%)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Average time worker was idle: 4.26 s
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Time job spent in pending queue: average 1.12 s, longest 9.93 s
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Job execution time: average 0.56 s, max 2.68 s
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Job life time (pending + execution): average 1.68 s, max 10.25
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Shader code size: total 9,506 MiB, numShaders 754, average 12,91 KiB, min 2,32 KiB, max 48,992 KiB
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 66.57 s
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Jobs were issued in 734 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Average processing rate: 11.03 jobs/sec
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Total thread time: 349,381 s
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Total thread preprocess time: 57,077 s
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Percentage time preprocessing: 16.34%
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Effective parallelization: 5.25 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.656074
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled   15 times, average 1.51 sec, max 2.61 sec, min 0.56 sec)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled   13 times, average 1.26 sec, max 2.18 sec, min 1.09 sec)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled   13 times, average 1.26 sec, max 2.30 sec, min 1.03 sec)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: TMaterialCHSFPrecomputedVolumetricLightmapLightingPolicyFAnyHitShader (compiled   15 times, average 1.11 sec, max 2.37 sec, min 0.87 sec)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display:             TBasePassPSFSelfShadowedVolumetricLightmapPolicy (compiled    6 times, average 1.02 sec, max 1.74 sec, min 0.37 sec)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 8.11% of total time (compiled   36 times, average 0.79 sec, max 1.14 sec, min 0.61 sec)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 6.86% of total time (compiled   63 times, average 0.38 sec, max 1.64 sec, min 0.17 sec)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 6.50% of total time (compiled   15 times, average 1.51 sec, max 2.61 sec, min 0.56 sec)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display:                                             FDebugViewModePS - 6.46% of total time (compiled   28 times, average 0.81 sec, max 1.08 sec, min 0.59 sec)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display:      TBasePassPSFPrecomputedVolumetricLightmapLightingPolicy - 5.25% of total time (compiled   42 times, average 0.44 sec, max 1.75 sec, min 0.28 sec)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: === Material stats ===
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Materials Translated:    340
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Material Total Translate Time: 0.41 s
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Material Translation Only: 0.22 s (53%)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: Material Cache Hits: 18 (5%)
+[2026.11.30-20.05.36:042][699]LogShaderCompilers: Display: ================================================
+[2026.11.30-20.05.43:628][ 10]LightingResults: Warning: SM_Pared2 Object has overlapping UVs.
+[2026.11.30-20.05.43:628][ 10]LightingResults: SM_Pared2 Lightmap UV are overlapping by 6.2%. Please adjust content - Enable Error Coloring to visualize.
+[2026.11.30-20.05.48:277][222]LightingResults: Warning: SM_Pared2 Object has overlapping UVs.
+[2026.11.30-20.05.48:277][222]LightingResults: SM_Pared2 Lightmap UV are overlapping by 6.2%. Please adjust content - Enable Error Coloring to visualize.
+[2026.11.30-20.05.48:407][228]LightingResults: Warning: SM_CosasAbajo1 Object has overlapping UVs.
+[2026.11.30-20.05.48:407][228]LightingResults: SM_CosasAbajo1 Lightmap UV are overlapping by 5.9%. Please adjust content - Enable Error Coloring to visualize.
+[2026.11.30-20.05.54:699][518]LightingResults: Warning: SM_Techo3 Object has overlapping UVs.
+[2026.11.30-20.05.54:699][518]LightingResults: SM_Techo3 Lightmap UV are overlapping by 50.0%. Please adjust content - Enable Error Coloring to visualize.
+[2026.11.30-20.05.55:145][539]Job is a success!
+[2026.11.30-20.05.55:457][541]LogVolumetricLightmapImport: Imported Volumetric Lightmap in 0.004s
+[2026.11.30-20.05.55:457][541]LogVolumetricLightmapImport:      Indirection Texture 16x16x16 = 0.0Mb
+[2026.11.30-20.05.55:457][541]LogVolumetricLightmapImport:      BrickData (all levels) 0.0Mb
+[2026.11.30-20.05.55:457][541]LogVolumetricLightmapImport:      Bricks at depth
+[2026.11.30-20.05.55:457][541]LogVolumetricLightmapImport:          0: 7.1% covering 100.0% of volume
+[2026.11.30-20.05.55:457][541]LogVolumetricLightmapImport:          1: 7.1% covering 1.6% of volume
+[2026.11.30-20.05.55:457][541]LogVolumetricLightmapImport:          2: 85.7% covering 0.3% of volume
+[2026.11.30-20.05.55:457][541]LogVolumetricLightmapImport:      Bricks in each level
+[2026.11.30-20.05.55:457][541]LogVolumetricLightmapImport:          L_MafiaBarn_Demo 			 14 bricks 	 100.0% (Persistent Level)
+[2026.11.30-20.05.56:000][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:HQ_Lightmap0_2 (TFO_AutoDXT, 1024x1024 x1x1x1) (Required Memory Estimate: 126.416656 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:002][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:LQ_Lightmap_0_2 (TFO_DXT1, 1024x1024 x1x1x1) (Required Memory Estimate: 124.041655 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:002][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:HQ_Lightmap0_3 (TFO_AutoDXT, 1024x1024 x1x1x1) (Required Memory Estimate: 126.416656 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:005][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:HQ_Lightmap0_1 (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 294.333316 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:005][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:LQ_Lightmap_0_1 (TFO_DXT1, 2048x2048 x1x1x1) (Required Memory Estimate: 286.333315 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:006][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:HQ_Lightmap0_4 (TFO_AutoDXT, 1024x1024 x1x1x1) (Required Memory Estimate: 126.416656 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:026][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:LQ_Lightmap_0_3 (TFO_DXT1, 1024x1024 x1x1x1) (Required Memory Estimate: 124.041655 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:192][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:HQ_Lightmap0_6 (TFO_AutoDXT, 128x128 x1x1x1) (Required Memory Estimate: 3.604127 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:192][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:LQ_Lightmap_0_5 (TFO_DXT1, 128x128 x1x1x1) (Required Memory Estimate: 2.885386 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:192][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:HQ_Lightmap0_5 (TFO_AutoDXT, 128x128 x1x1x1) (Required Memory Estimate: 3.604127 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:192][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:LQ_Lightmap_0_6 (TFO_DXT1, 128x128 x1x1x1) (Required Memory Estimate: 2.885386 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:201][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:HQ_Lightmap0_7 (TFO_AutoDXT, 128x128 x1x1x1) (Required Memory Estimate: 3.604127 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:201][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:LQ_Lightmap_0_7 (TFO_DXT1, 128x128 x1x1x1) (Required Memory Estimate: 2.885386 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:201][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:LQ_Lightmap_0_4 (TFO_DXT1, 1024x1024 x1x1x1) (Required Memory Estimate: 124.041655 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:211][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:HQ_Lightmap0_8 (TFO_AutoDXT, 128x128 x1x1x1) (Required Memory Estimate: 3.604127 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:211][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:LQ_Lightmap_0_8 (TFO_DXT1, 128x128 x1x1x1) (Required Memory Estimate: 2.885386 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:222][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:HQ_Lightmap0_9 (TFO_AutoDXT, 16x16 x1x1x1) (Required Memory Estimate: 1.04065 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:225][541]LogDerivedDataCache: C:/Users/jorge/AppData/Local/UnrealEngine/Common/DerivedDataCache: Move collision when writing file C:/Users/jorge/AppData/Local/UnrealEngine/Common/DerivedDataCache/Buckets/LegacyTEXTURE/55/83/a8046bd35756091c9089ef7aeed73f83ecae.udd from '/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:HQ_Lightmap0_6'.
+[2026.11.30-20.05.56:227][541]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:LQ_Lightmap_0_9 (TFO_DXT1, 16x16 x1x1x1) (Required Memory Estimate: 1.029429 MB), EncodeSpeed: Fast
+[2026.11.30-20.05.56:230][541]LogDerivedDataCache: C:/Users/jorge/AppData/Local/UnrealEngine/Common/DerivedDataCache: Move collision when writing file C:/Users/jorge/AppData/Local/UnrealEngine/Common/DerivedDataCache/Buckets/LegacyTEXTURE/d5/b2/5cfbc7a95de8545904941a36449bd8160bfb.udd from '/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_BuiltData.L_MafiaBarn_Demo_BuiltData:LQ_Lightmap_0_8'.
+[2026.11.30-20.05.56:264][541]Lightmass on JORGE: 55.9 sec total, 1.21 sec importing, 328.902 ms setup, 13.1 sec photons, 41.2 sec processing, 0 us extra exporting [107/107 mappings]. Threads: 10:18 min total, 3:52 min processing.
+[2026.11.30-20.05.56:330][541]LogStaticLightingSystem: L_MafiaBarn_Demo_BuiltData storing lightmap data for 107 meshes in 9 LightmapResourceClusters (11.9 Meshes per cluster).
+[2026.11.30-20.05.56:385][541]LogUObjectHash: Compacting FUObjectHashTables data took   0.82ms
+[2026.11.30-20.05.56:400][541]LogStaticLightingSystem: Illumination: 1:02 min (497.085 ms encoding lightmaps, 56 us encoding shadowmaps)
+[2026.11.30-20.05.56:400][541]LogStaticLightingSystem: Lightmap texture memory:  14.4 MB (14.4 MB streaming, 0.0 MB non-streaming), 18 textures
+[2026.11.30-20.05.56:400][541]LogStaticLightingSystem: Shadowmap texture memory: 0.0 MB (0.0 MB streaming, 0.0 MB non-streaming), 0 textures
+[2026.11.30-20.05.57:413][541]DumpUnbuiltLightIteractions
+[2026.11.30-20.05.57:413][541]Lights with unbuilt interactions: 0
+[2026.11.30-20.05.57:413][541]
+[2026.11.30-20.05.57:413][541]Primitives with unbuilt interactions: 0
+[2026.11.30-20.05.57:413][541]LogEngine: Warning: MapBuildDataID for vi2ldcomw_tier_2 was updated during the static lighting build, marking package dirty (StaticMeshComponent /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo.L_MafiaBarn_Demo:PersistentLevel.StaticMeshActor_3.StaticMeshComponent0)
+[2026.11.30-20.06.00:772][541]Cmd: MAP CHECK NOTIFYRESULTS
+[2026.11.30-20.06.00:773][541]MapCheck: Warning: StaticMeshActor_0 Large actor receives a pre-shadow and will cause an extreme performance hit unless bCastDynamicShadow is set to false. 
+[2026.11.30-20.06.00:774][541]MapCheck: Map check complete: 0 Error(s), 1 Warning(s), took 1,198ms to complete.
+[2026.11.30-20.06.04:483][738]LogSlate: Window 'Message Log' being destroyed
+[2026.11.30-20.06.04:491][738]LogSlate: Window 'Message Log' being destroyed
+[2026.11.30-20.06.08:317][965]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.30-20.06.08:335][965]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.11.30-20.06.08:335][965]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.30-20.06.08:335][965]LogPlayLevel: Creating play world package: /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo
+[2026.11.30-20.06.08:360][965]LogPlayLevel: PIE: StaticDuplicateObject took: (0.024546s)
+[2026.11.30-20.06.08:360][965]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo.L_MafiaBarn_Demo to /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo.L_MafiaBarn_Demo (0.024609s)
+[2026.11.30-20.06.08:384][965]LogUObjectHash: Compacting FUObjectHashTables data took   0.68ms
+[2026.11.30-20.06.08:386][965]LogChaosDD: Creating Chaos Debug Draw Scene for world L_MafiaBarn_Demo
+[2026.11.30-20.06.08:389][965]LogPlayLevel: PIE: World Init took: (0.003435s)
+[2026.11.30-20.06.08:389][965]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2026.11.30-20.06.08:389][965]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.11.30-20.06.08:389][965]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.30-20.06.08:389][965]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.30-20.06.08:389][965]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.30-20.06.08:389][965]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.30-20.06.08:389][965]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.30-20.06.08:389][965]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.30-20.06.08:389][965]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.30-20.06.08:389][965]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.30-20.06.08:389][965]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.30-20.06.08:389][965]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.30-20.06.08:389][965]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.30-20.06.08:389][965]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.11.30-20.06.08:394][965]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Altavoces (Realtek(R) Audio)'
+[2026.11.30-20.06.08:394][965]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Varios micrófonos (Realtek(R) Audio)'
+[2026.11.30-20.06.08:395][965]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Altavoces (Realtek(R) Audio)'
+[2026.11.30-20.06.08:395][965]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Varios micrófonos (Realtek(R) Audio)'
+[2026.11.30-20.06.08:397][965]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Altavoces (Realtek(R) Audio)'
+[2026.11.30-20.06.08:398][965]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Varios micrófonos (Realtek(R) Audio)'
+[2026.11.30-20.06.08:403][965]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.11.30-20.06.08:403][965]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.11.30-20.06.08:403][965]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.11.30-20.06.08:405][965]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.30-20.06.08:409][965]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.30-20.06.08:409][965]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.30-20.06.08:409][965]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.11.30-20.06.08:409][965]LogAudioMixer: Display: Using Audio Hardware Device Altavoces (Realtek(R) Audio)
+[2026.11.30-20.06.08:409][965]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.30-20.06.08:409][965]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.30-20.06.08:409][965]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.30-20.06.08:410][965]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2026.11.30-20.06.08:413][965]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2026.11.30-20.06.08:416][965]LogInit: FAudioDevice initialized with ID 3.
+[2026.11.30-20.06.08:416][965]LogAudio: Display: Audio Device (ID: 3) registered with world 'L_MafiaBarn_Demo'.
+[2026.11.30-20.06.08:416][965]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 3
+[2026.11.30-20.06.08:417][965]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-20.06.08:421][965]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.11.30-20.06.08:429][965]LogWorld: Bringing World /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo.L_MafiaBarn_Demo up for play (max tick rate 60) at 2026.11.30-21.06.08
+[2026.11.30-20.06.08:429][965]LogWorld: Bringing up level for play took: 0.007597
+[2026.11.30-20.06.08:433][965]LogOnline: OSS: Created online subsystem instance for: :Context_6
+[2026.11.30-20.06.08:434][965]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.11.30-20.06.08:439][965]PIE: Server logged in
+[2026.11.30-20.06.08:441][965]PIE: Play in editor total start time 0,106 seconds.
+[2026.11.30-20.06.08:465][965]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.06.08:626][966]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.11.30-20.06.10:995][ 26]LogSlate: Display: Font face '../../Content/Slate/Testing/Fonts/Roboto-BoldItalic.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.11.30-20.06.19:560][268]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-20.06.19:560][268]LogWorld: BeginTearingDown for /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo
+[2026.11.30-20.06.19:561][268]LogWorld: UWorld::CleanupWorld for L_MafiaBarn_Demo, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-20.06.19:562][268]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.06.19:583][268]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.30-20.06.19:586][268]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.06.19:618][268]LogAudio: Display: Audio Device unregistered from world 'L_MafiaBarn_Demo'.
+[2026.11.30-20.06.19:619][268]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 3
+[2026.11.30-20.06.19:621][268]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=3, StreamState=4
+[2026.11.30-20.06.19:628][268]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.11.30-20.06.19:632][268]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-20.06.19:637][268]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2026.11.30-20.06.19:683][268]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.06.19:726][269]LogPlayLevel: Display: Destroying online subsystem :Context_6
+[2026.11.30-20.08.36:887][762]Cmd: DELETE
+[2026.11.30-20.08.36:889][762]Cmd: ACTOR DELETE
+[2026.11.30-20.08.36:910][762]LogEditorActor: Deleted Actor: PostProcessVolume
+[2026.11.30-20.08.36:911][762]LogEditorActor: Deleted Actor: PostProcessVolume
+[2026.11.30-20.08.36:940][762]LogUObjectHash: Compacting FUObjectHashTables data took   0.66ms
+[2026.11.30-20.08.36:948][762]LogEditorActor: Deleted 2 Actors (0.056 secs)
+[2026.11.30-20.08.48:959][461]Cmd: DELETE
+[2026.11.30-20.08.48:959][461]Cmd: ACTOR DELETE
+[2026.11.30-20.08.48:965][461]LogEditorActor: Deleted Actor: VolumetricCloud
+[2026.11.30-20.08.48:989][461]LogUObjectHash: Compacting FUObjectHashTables data took   0.48ms
+[2026.11.30-20.08.48:993][461]LogEditorActor: Deleted 1 Actors (0.033 secs)
+[2026.11.30-20.08.50:241][536]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.30-20.08.50:259][536]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.11.30-20.08.50:259][536]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.30-20.08.50:259][536]LogPlayLevel: Creating play world package: /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo
+[2026.11.30-20.08.50:285][536]LogPlayLevel: PIE: StaticDuplicateObject took: (0.025227s)
+[2026.11.30-20.08.50:285][536]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo.L_MafiaBarn_Demo to /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo.L_MafiaBarn_Demo (0.025286s)
+[2026.11.30-20.08.50:310][536]LogUObjectHash: Compacting FUObjectHashTables data took   0.68ms
+[2026.11.30-20.08.50:313][536]LogChaosDD: Creating Chaos Debug Draw Scene for world L_MafiaBarn_Demo
+[2026.11.30-20.08.50:316][536]LogPlayLevel: PIE: World Init took: (0.002491s)
+[2026.11.30-20.08.50:316][536]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2026.11.30-20.08.50:316][536]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.11.30-20.08.50:316][536]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.30-20.08.50:316][536]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.30-20.08.50:316][536]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.30-20.08.50:316][536]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.30-20.08.50:316][536]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.30-20.08.50:316][536]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.30-20.08.50:316][536]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.30-20.08.50:316][536]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.30-20.08.50:316][536]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.30-20.08.50:316][536]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.30-20.08.50:316][536]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.30-20.08.50:316][536]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.11.30-20.08.50:320][536]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Altavoces (Realtek(R) Audio)'
+[2026.11.30-20.08.50:321][536]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Varios micrófonos (Realtek(R) Audio)'
+[2026.11.30-20.08.50:322][536]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Altavoces (Realtek(R) Audio)'
+[2026.11.30-20.08.50:322][536]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Varios micrófonos (Realtek(R) Audio)'
+[2026.11.30-20.08.50:323][536]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Altavoces (Realtek(R) Audio)'
+[2026.11.30-20.08.50:324][536]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Varios micrófonos (Realtek(R) Audio)'
+[2026.11.30-20.08.50:330][536]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.11.30-20.08.50:330][536]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.11.30-20.08.50:330][536]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.11.30-20.08.50:331][536]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.30-20.08.50:337][536]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.30-20.08.50:337][536]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.30-20.08.50:337][536]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.11.30-20.08.50:337][536]LogAudioMixer: Display: Using Audio Hardware Device Altavoces (Realtek(R) Audio)
+[2026.11.30-20.08.50:337][536]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.30-20.08.50:337][536]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.30-20.08.50:337][536]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.30-20.08.50:338][536]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=4
+[2026.11.30-20.08.50:341][536]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2026.11.30-20.08.50:343][536]LogInit: FAudioDevice initialized with ID 4.
+[2026.11.30-20.08.50:343][536]LogAudio: Display: Audio Device (ID: 4) registered with world 'L_MafiaBarn_Demo'.
+[2026.11.30-20.08.50:343][536]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 4
+[2026.11.30-20.08.50:344][536]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-20.08.50:348][536]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.11.30-20.08.50:356][536]LogWorld: Bringing World /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo.L_MafiaBarn_Demo up for play (max tick rate 60) at 2026.11.30-21.08.50
+[2026.11.30-20.08.50:356][536]LogWorld: Bringing up level for play took: 0.007622
+[2026.11.30-20.08.50:360][536]LogOnline: OSS: Created online subsystem instance for: :Context_7
+[2026.11.30-20.08.50:361][536]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.11.30-20.08.50:366][536]PIE: Server logged in
+[2026.11.30-20.08.50:369][536]PIE: Play in editor total start time 0,11 seconds.
+[2026.11.30-20.08.50:386][537]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.09.02:669][269]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2014.955444
+[2026.11.30-20.09.02:819][277]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.30-20.09.02:819][277]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2015.088379, Update Interval: 346.696991
+[2026.11.30-20.09.04:839][396]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-20.09.04:840][396]LogWorld: BeginTearingDown for /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo
+[2026.11.30-20.09.04:840][396]LogWorld: UWorld::CleanupWorld for L_MafiaBarn_Demo, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-20.09.04:841][396]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.09.04:845][396]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.30-20.09.04:847][396]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.09.04:875][396]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-20.09.04:877][396]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 4
+[2026.11.30-20.09.04:878][396]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=4, StreamState=4
+[2026.11.30-20.09.04:885][396]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.11.30-20.09.04:896][396]LogUObjectHash: Compacting FUObjectHashTables data took   0.69ms
+[2026.11.30-20.09.04:935][397]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.09.04:941][397]LogPlayLevel: Display: Destroying online subsystem :Context_7
+[2026.11.30-20.09.13:413][891]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/MafiaBarnPack/Blueprints/Interfaces/BP_LadderTeleport.BP_LadderTeleport
+[2026.11.30-20.09.13:576][891]LogStreaming: Display: FlushAsyncLoading(519): 1 QueuedPackages, 0 AsyncPackages
+[2026.11.30-20.11.29:186][757]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/MafiaBarnPack/Blueprints/Interfaces/BPI_Interact.BPI_Interact
+[2026.11.30-20.11.35:695][123]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-20.11.35:695][123]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.11.35:811][123]LogUObjectHash: Compacting FUObjectHashTables data took   1.49ms
+[2026.11.30-20.11.49:378][935]LogSlate: Window 'BP_LadderTeleport' being destroyed
+[2026.11.30-20.11.49:403][935]LogFileManager: Warning: DeleteFile was unable to delete 'C:/Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini', retrying in .5s...
+[2026.11.30-20.11.49:906][935]LogFileManager: Warning: DeleteFile recovered during retry!
+[2026.11.30-20.11.49:928][935]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-20.11.49:928][935]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.11.50:032][935]LogUObjectHash: Compacting FUObjectHashTables data took   1.30ms
+[2026.11.30-20.15.21:933][868]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2394.220947
+[2026.11.30-20.15.22:938][871]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.30-20.15.22:938][871]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2394.887695, Update Interval: 327.159027
+[2026.11.30-20.15.51:726][956]LogUObjectHash: Compacting FUObjectHashTables data took   1.58ms
+[2026.11.30-20.15.51:729][956]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo] ([2] browsable assets)...
+[2026.11.30-20.15.51:729][956]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo]
+[2026.11.30-20.15.51:988][956]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_Auto3
+[2026.11.30-20.15.51:989][956]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/L_MafiaBarn_Demo_Auto3765FD5984C46257537A2D9B70C4B9DCD.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_Auto3.umap'
+[2026.11.30-20.15.51:993][956]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo' took 0.313
+[2026.11.30-20.15.51:994][956]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.313
+[2026.11.30-20.16.46:056][983]LogAssetEditorSubsystem: Opening Asset editor for StaticMesh /Game/SM_SueloAbajo3.SM_SueloAbajo3
+[2026.11.30-20.16.51:252][108]LogSlate: Window 'SM_SueloAbajo3' being destroyed
+[2026.11.30-20.16.51:412][108]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-20.16.51:412][108]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.16.51:503][108]LogUObjectHash: Compacting FUObjectHashTables data took   1.49ms
+[2026.11.30-20.17.09:972][294]LogAssetEditorSubsystem: Opening Asset editor for StaticMesh /Game/SM_SueloAbajo3.SM_SueloAbajo3
+[2026.11.30-20.17.30:740][752]LogExportMeshUtils: Display: ImportMeshLODDialog: User cancel import LOD index 1.
+[2026.11.30-20.17.30:758][752]LogStaticMesh: Display: Waiting for static meshes to be ready 0/1 (/Game/SM_SueloAbajo3) ...
+[2026.11.30-20.17.40:101][ 21]LogExportMeshUtils: Warning: ImportMeshLODDialog: Invalid mesh LOD index 3, no prior LOD index exists.
+[2026.11.30-20.17.40:182][ 21]LogSlate: Warning: Ignoring SetUserFocus because it's not an active modal Window (user 0 not set to SComboBox< TSharedPtr<FString> > [STextComboBox.cpp(15)].
+[2026.11.30-20.17.41:307][ 21]LogSlate: Window 'Message' being destroyed
+[2026.11.30-20.17.41:314][ 21]Message dialog closed, result: Ok, title: Message, text: Failed to import LOD3
+[2026.11.30-20.17.41:334][ 21]LogStaticMesh: Display: Waiting for static meshes to be ready 0/1 (/Game/SM_SueloAbajo3) ...
+[2026.11.30-20.18.06:278][400]LogStaticMesh: Display: Building static mesh SM_SueloAbajo3 (Required Memory Estimate: 171.249507 MB)...
+[2026.11.30-20.18.06:294][400]LogStaticMesh: Display: Waiting for static meshes to be ready 0/1 (/Game/SM_SueloAbajo3) ...
+[2026.11.30-20.18.19:874][400]LogStaticMesh: Built static mesh [13.60s] /Game/SM_SueloAbajo3.SM_SueloAbajo3
+[2026.11.30-20.18.31:744][594]LogExportMeshUtils: Display: ImportMeshLODDialog: User cancel import LOD index 3.
+[2026.11.30-20.18.31:762][594]LogStaticMesh: Display: Waiting for static meshes to be ready 0/1 (/Game/SM_SueloAbajo3) ...
+[2026.11.30-20.21.38:206][202]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2770.494385
+[2026.11.30-20.21.39:211][205]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.30-20.21.39:211][205]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2771.162354, Update Interval: 324.269531
+[2026.11.30-20.25.52:680][964]LogUObjectHash: Compacting FUObjectHashTables data took   1.70ms
+[2026.11.30-20.25.52:686][964]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo] ([2] browsable assets)...
+[2026.11.30-20.25.52:686][964]OBJ SavePackage: Finished generating thumbnails for package [/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo]
+[2026.11.30-20.25.52:935][964]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_Auto4
+[2026.11.30-20.25.52:936][964]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/L_MafiaBarn_Demo_Auto48C7800B64AF24F45088BCA82B6E38F92.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo_Auto4.umap'
+[2026.11.30-20.25.52:941][964]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo' took 0.324
+[2026.11.30-20.25.52:941][964]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.324
+[2026.11.30-20.25.52:942][964]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/SM_SueloAbajo3] ([1] browsable assets)...
+[2026.11.30-20.25.53:292][964]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/SM_SueloAbajo3.SM_SueloAbajo3]
+[2026.11.30-20.25.53:293][964]OBJ SavePackage: Finished generating thumbnails for package [/Game/SM_SueloAbajo3]
+[2026.11.30-20.25.53:394][964]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/SM_SueloAbajo3_Auto4
+[2026.11.30-20.25.53:395][964]LogSavePackage: Moving '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/SM_SueloAbajo3_Auto4F52FF3F64BF384B8CA42568A4F5E4648.tmp' to '../../../../../../Users/jorge/OneDrive/Documents/Practica5_Dispositivos/Practica5_Jorge_Saez/Saved/Autosaves/Game/SM_SueloAbajo3_Auto4.uasset'
+[2026.11.30-20.25.53:398][964]LogFileHelpers: Auto-saving content packages took 0.458
+[2026.11.30-20.27.59:768][345]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3152.054443
+[2026.11.30-20.28.00:769][348]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.30-20.28.00:769][348]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3152.721924, Update Interval: 353.113190
+[2026.11.30-20.31.06:206][ 11]LogSlate: Warning: Ignoring SetUserFocus because it's not an active modal Window (user 0 not set to SComboBox< TSharedPtr<FString> > [STextComboBox.cpp(15)].
+[2026.11.30-20.31.08:477][ 11]LogSlate: Window 'Message' being destroyed
+[2026.11.30-20.31.08:507][ 11]Message dialog closed, result: Yes, title: Message, text: Changing LOD group will overwrite the current settings with the defaults from LOD group 'LargeProp'. Do you wish to continue?
+[2026.11.30-20.31.08:511][ 11]LogStaticMesh: Display: Building static mesh SM_SueloAbajo3 (Required Memory Estimate: 171.249507 MB)...
+[2026.11.30-20.31.08:527][ 11]LogStaticMesh: Display: Waiting for static meshes to be ready 0/1 (/Game/SM_SueloAbajo3) ...
+[2026.11.30-20.31.21:731][ 11]LogStaticMesh: Built static mesh [13.22s] /Game/SM_SueloAbajo3.SM_SueloAbajo3
+[2026.11.30-20.31.36:286][375]LogExportMeshUtils: Display: ImportMeshLODDialog: User cancel import LOD index 4.
+[2026.11.30-20.31.36:305][375]LogStaticMesh: Display: Waiting for static meshes to be ready 0/1 (/Game/SM_SueloAbajo3) ...
+[2026.11.30-20.31.38:830][446]LogSlate: Window 'SM_SueloAbajo3' being destroyed
+[2026.11.30-20.31.38:992][446]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-20.31.38:992][446]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.31.39:062][446]LogUObjectHash: Compacting FUObjectHashTables data took   2.10ms
+[2026.11.30-20.31.48:694][  8]LogAssetEditorSubsystem: Opening Asset editor for StaticMesh /Game/SM_SueloAbajo3.SM_SueloAbajo3
+[2026.11.30-20.34.52:033][565]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3564.321533
+[2026.11.30-20.34.53:032][567]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.30-20.34.53:032][567]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3564.987549, Update Interval: 311.530518
+[2026.11.30-20.35.47:397][737]LogSlate: Window 'SM_SueloAbajo3' being destroyed
+[2026.11.30-20.35.47:583][737]LogWorld: UWorld::CleanupWorld for World_8, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-20.35.47:583][737]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-20.35.47:672][737]LogUObjectHash: Compacting FUObjectHashTables data took   1.74ms
+[2026.11.30-20.35.50:198][879]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.30-20.35.50:215][879]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.11.30-20.35.50:215][879]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.30-20.35.50:215][879]LogPlayLevel: Creating play world package: /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo
+[2026.11.30-20.35.50:239][879]LogPlayLevel: PIE: StaticDuplicateObject took: (0.024335s)
+[2026.11.30-20.35.50:240][879]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/MafiaBarnPack/Maps/L_MafiaBarn_Demo.L_MafiaBarn_Demo to /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo.L_MafiaBarn_Demo (0.024408s)
+[2026.11.30-20.35.50:273][879]LogUObjectHash: Compacting FUObjectHashTables data took   1.71ms
+[2026.11.30-20.35.50:276][879]LogChaosDD: Creating Chaos Debug Draw Scene for world L_MafiaBarn_Demo
+[2026.11.30-20.35.50:278][879]LogPlayLevel: PIE: World Init took: (0.002939s)
+[2026.11.30-20.35.50:278][879]LogAudio: Display: Creating Audio Device:                 Id: 5, Scope: Unique, Realtime: True
+[2026.11.30-20.35.50:278][879]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.11.30-20.35.50:278][879]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.30-20.35.50:278][879]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.30-20.35.50:278][879]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.30-20.35.50:278][879]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.30-20.35.50:278][879]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.30-20.35.50:278][879]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.30-20.35.50:278][879]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.30-20.35.50:278][879]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.30-20.35.50:278][879]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.30-20.35.50:278][879]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.30-20.35.50:278][879]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.30-20.35.50:278][879]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.11.30-20.35.50:285][879]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Altavoces (Realtek(R) Audio)'
+[2026.11.30-20.35.50:285][879]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Varios micrófonos (Realtek(R) Audio)'
+[2026.11.30-20.35.50:287][879]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Altavoces (Realtek(R) Audio)'
+[2026.11.30-20.35.50:288][879]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Varios micrófonos (Realtek(R) Audio)'
+[2026.11.30-20.35.50:288][879]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Altavoces (Realtek(R) Audio)'
+[2026.11.30-20.35.50:289][879]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Varios micrófonos (Realtek(R) Audio)'
+[2026.11.30-20.35.50:295][879]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.11.30-20.35.50:296][879]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.11.30-20.35.50:296][879]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.11.30-20.35.50:297][879]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.30-20.35.50:304][879]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.30-20.35.50:304][879]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.30-20.35.50:304][879]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.11.30-20.35.50:304][879]LogAudioMixer: Display: Using Audio Hardware Device Altavoces (Realtek(R) Audio)
+[2026.11.30-20.35.50:305][879]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.30-20.35.50:305][879]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.30-20.35.50:305][879]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.30-20.35.50:306][879]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=5
+[2026.11.30-20.35.50:309][879]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=5
+[2026.11.30-20.35.50:312][879]LogInit: FAudioDevice initialized with ID 5.
+[2026.11.30-20.35.50:312][879]LogAudio: Display: Audio Device (ID: 5) registered with world 'L_MafiaBarn_Demo'.
+[2026.11.30-20.35.50:312][879]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 5
+[2026.11.30-20.35.50:313][879]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-20.35.50:318][879]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.11.30-20.35.50:326][879]LogWorld: Bringing World /Game/MafiaBarnPack/Maps/UEDPIE_0_L_MafiaBarn_Demo.L_MafiaBarn_Demo up for play (max tick rate 60) at 2026.11.30-21.35.50
+[2026.11.30-20.35.50:326][879]LogWorld: Bringing up level for play took: 0.008236
+[2026.11.30-20.35.50:330][879]LogOnline: OSS: Created online subsystem instance for: :Context_13
+[2026.11.30-20.35.50:331][879]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.11.30-20.35.50:336][879]PIE: Server logged in
+[2026.11.30-20.35.50:340][879]PIE: Play in editor total start time 0,124 seconds.
+[2026.11.30-20.35.50:382][879]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
