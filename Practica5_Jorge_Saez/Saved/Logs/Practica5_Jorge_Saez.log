@@ -3963,3 +3963,198 @@ Stack:
 [2026.11.30-19.53.07:866][318]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
 [2026.11.30-19.53.07:866][318]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
 [2026.11.30-19.53.07:866][318]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: ================================================
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Total job queries 2916, among them cache hits 677 (23.22%), DDC hits 1135 (38.92%), Duplicates 372 (12.76%)
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Tracking 1867 distinct input hashes that result in 1319 distinct outputs (70.65%)
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: RAM used: 17,07 MiB of 819,20 MiB budget. Usage: 2.08%
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Shaders Compiled: 732
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Jobs assigned 732, completed 732 (100%)
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Average time worker was idle: 2.26 s
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Time job spent in pending queue: average 1.13 s, longest 9.93 s
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Job execution time: average 0.55 s, max 2.68 s
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Job life time (pending + execution): average 1.68 s, max 10.25
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Shader code size: total 9,473 MiB, numShaders 752, average 12,899 KiB, min 2,32 KiB, max 48,992 KiB
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 65.24 s
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Jobs were issued in 732 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Average processing rate: 11.22 jobs/sec
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Total thread time: 347,31 s
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Total thread preprocess time: 55,814 s
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Percentage time preprocessing: 16.07%
+[2026.11.30-19.53.35:958][447]LogShaderCompilers: Display: Effective parallelization: 5.32 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.665417
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled   15 times, average 1.51 sec, max 2.61 sec, min 0.56 sec)
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled   13 times, average 1.26 sec, max 2.18 sec, min 1.09 sec)
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled   13 times, average 1.26 sec, max 2.30 sec, min 1.03 sec)
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display: TMaterialCHSFPrecomputedVolumetricLightmapLightingPolicyFAnyHitShader (compiled   13 times, average 1.12 sec, max 2.37 sec, min 0.87 sec)
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display:             TBasePassPSFSelfShadowedVolumetricLightmapPolicy (compiled    6 times, average 1.02 sec, max 1.74 sec, min 0.37 sec)
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 8.16% of total time (compiled   36 times, average 0.79 sec, max 1.14 sec, min 0.61 sec)
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 6.90% of total time (compiled   63 times, average 0.38 sec, max 1.64 sec, min 0.17 sec)
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 6.54% of total time (compiled   15 times, average 1.51 sec, max 2.61 sec, min 0.56 sec)
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display:                                             FDebugViewModePS - 6.50% of total time (compiled   28 times, average 0.81 sec, max 1.08 sec, min 0.59 sec)
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display:      TBasePassPSFPrecomputedVolumetricLightmapLightingPolicy - 5.28% of total time (compiled   42 times, average 0.44 sec, max 1.75 sec, min 0.28 sec)
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display: === Material stats ===
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display: Materials Translated:    327
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display: Material Total Translate Time: 0.41 s
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display: Material Translation Only: 0.22 s (54%)
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display: Material Cache Hits: 17 (5%)
+[2026.11.30-19.53.35:959][447]LogShaderCompilers: Display: ================================================
+[2026.11.30-19.57.17:205][521]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1309.480957
+[2026.11.30-19.57.17:377][527]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.30-19.57.17:377][527]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1309.619751, Update Interval: 326.942963
+[2026.11.30-19.58.18:827][147]LogStreaming: Display: FlushAsyncLoading(489): 1 QueuedPackages, 0 AsyncPackages
+[2026.11.30-19.58.18:828][147]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Water/Textures/Caustics/Caustics_Animated_01_HDR.Caustics_Animated_01_HDR
+[2026.11.30-19.58.18:829][147]LogModuleManager: InternalLoadLibrary: 'TextureEditor' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TextureEditor.dll')
+[2026.11.30-19.58.19:178][147]LogTexture: Display: Building texture TwoD: /Water/Textures/Caustics/Caustics_Animated_01_HDR.Caustics_Animated_01_HDR (RGBA16F, 4096x2048 x1x1x1) (Required Memory Estimate: 363.666649 MB), EncodeSpeed: Fast
+[2026.11.30-19.58.38:230][208]LogSlate: Window 'Caustics_Animated_01_HDR' being destroyed
+[2026.11.30-19.58.44:058][530]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/MafiaBarnPack/Textures/Props/T_BrokenCar_C.T_BrokenCar_C
+[2026.11.30-19.59.11:490][126]LogSlate: Window 'T_BrokenCar_C' being destroyed
+[2026.11.30-20.00.01:584][855]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.00.04:321][990]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.00.04:328][990]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.00.24:301][604]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.00.35:397][958]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.00.35:403][958]LogTexture: Display: Texture (T_PropsSet_N) Enabled=1
+[2026.11.30-20.00.35:477][958]LogTexture: Display: Texture (T_PropsSet_N) Resizing to <= 2048 Source Size=4096x4096 Built Size=4096x4096
+[2026.11.30-20.00.35:653][958]LogTexture: Display: Texture (T_PropsSet_N) did resize Source Size=2048x2048 Built Size=2048x2048
+[2026.11.30-20.00.35:654][958]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 4096x4096 now: 2048x2048 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_PropsSet_N.T_PropsSet_N]
+[2026.11.30-20.00.35:661][958]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_PropsSet_N.T_PropsSet_N (TFO_BC5, 2048x2048 x1x1x1) (Required Memory Estimate: 382.499988 MB), EncodeSpeed: Fast
+[2026.11.30-20.00.35:698][958]LogSlate: Last resort fallback font was requested. Font: '<unknown>', Character: '<unknown>'
+[2026.11.30-20.00.35:715][958]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/SlateDebug/Fonts/LastResort.ttf' with subface index 0 in Game thread.
+[2026.11.30-20.00.35:715][958]LogSlate: Display: Took 0.016114 seconds to synchronously load lazily loaded font '../../../Engine/Content/SlateDebug/Fonts/LastResort.ttf' (5269K) on Game thread.
+[2026.11.30-20.00.35:715][958]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/SlateDebug/Fonts/LastResort.ttf' subface 0 in Game thread.
+[2026.11.30-20.00.35:715][958]LogSlate: Display: Font face '../../../Engine/Content/SlateDebug/Fonts/LastResort.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.11.30-20.00.47:019][269]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.00.47:025][269]LogTexture: Display: Texture (T_2_PropsSet_N) Enabled=1
+[2026.11.30-20.00.47:109][269]LogTexture: Display: Texture (T_2_PropsSet_N) Resizing to <= 2048 Source Size=4096x4096 Built Size=4096x4096
+[2026.11.30-20.00.47:324][269]LogTexture: Display: Texture (T_2_PropsSet_N) did resize Source Size=2048x2048 Built Size=2048x2048
+[2026.11.30-20.00.47:324][269]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 4096x4096 now: 2048x2048 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_N.T_2_PropsSet_N]
+[2026.11.30-20.00.47:331][269]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_N.T_2_PropsSet_N (TFO_BC5, 2048x2048 x1x1x1) (Required Memory Estimate: 382.499988 MB), EncodeSpeed: Fast
+[2026.11.30-20.00.48:827][305]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.00.48:836][305]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.00.51:784][477]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.00.58:234][671]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.00.58:241][671]LogTexture: Display: Texture (T_Workbench_N) Enabled=1
+[2026.11.30-20.00.58:307][671]LogTexture: Display: Texture (T_Workbench_N) Resizing to <= 2048 Source Size=4096x4096 Built Size=4096x4096
+[2026.11.30-20.00.58:529][671]LogTexture: Display: Texture (T_Workbench_N) did resize Source Size=2048x2048 Built Size=2048x2048
+[2026.11.30-20.00.58:529][671]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 4096x4096 now: 2048x2048 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_Workbench_N.T_Workbench_N]
+[2026.11.30-20.00.58:535][671]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_Workbench_N.T_Workbench_N (TFO_BC5, 2048x2048 x1x1x1) (Required Memory Estimate: 382.499988 MB), EncodeSpeed: Fast
+[2026.11.30-20.00.59:544][680]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.00.59:656][680]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.01.01:147][764]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.01.08:762][931]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.01.08:768][931]LogTexture: Display: Texture (T_PropsSet_ARM) Enabled=1
+[2026.11.30-20.01.08:840][931]LogTexture: Display: Texture (T_PropsSet_ARM) Resizing to <= 2048 Source Size=4096x4096 Built Size=4096x4096
+[2026.11.30-20.01.08:999][931]LogTexture: Display: Texture (T_PropsSet_ARM) did resize Source Size=2048x2048 Built Size=2048x2048
+[2026.11.30-20.01.08:999][931]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 4096x4096 now: 2048x2048 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_PropsSet_ARM.T_PropsSet_ARM]
+[2026.11.30-20.01.09:005][931]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_PropsSet_ARM.T_PropsSet_ARM (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.11.30-20.01.13:189][123]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.01.13:196][123]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.01.14:817][215]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.01.21:918][364]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.01.21:923][364]LogTexture: Display: Texture (T_2_PropsSet_C) Enabled=1
+[2026.11.30-20.01.22:007][364]LogTexture: Display: Texture (T_2_PropsSet_C) Resizing to <= 2048 Source Size=4096x4096 Built Size=4096x4096
+[2026.11.30-20.01.22:175][364]LogTexture: Display: Texture (T_2_PropsSet_C) did resize Source Size=2048x2048 Built Size=2048x2048
+[2026.11.30-20.01.22:175][364]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 4096x4096 now: 2048x2048 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_C.T_2_PropsSet_C]
+[2026.11.30-20.01.22:183][364]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_C.T_2_PropsSet_C (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.11.30-20.01.24:115][424]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.01.24:122][424]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.01.27:064][595]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.01.33:405][738]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.01.33:410][738]LogTexture: Display: Texture (T_2_PropsSet_ARM) Enabled=1
+[2026.11.30-20.01.33:489][738]LogTexture: Display: Texture (T_2_PropsSet_ARM) Resizing to <= 2048 Source Size=4096x4096 Built Size=4096x4096
+[2026.11.30-20.01.33:677][738]LogTexture: Display: Texture (T_2_PropsSet_ARM) did resize Source Size=2048x2048 Built Size=2048x2048
+[2026.11.30-20.01.33:677][738]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 4096x4096 now: 2048x2048 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_ARM.T_2_PropsSet_ARM]
+[2026.11.30-20.01.33:683][738]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_2_PropsSet_ARM.T_2_PropsSet_ARM (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.11.30-20.01.36:067][829]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.01.36:074][829]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.01.37:698][921]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.01.43:346][ 73]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.01.43:352][ 73]LogTexture: Display: Texture (T_Workbench_C) Enabled=1
+[2026.11.30-20.01.43:422][ 73]LogTexture: Display: Texture (T_Workbench_C) Resizing to <= 2048 Source Size=4096x4096 Built Size=4096x4096
+[2026.11.30-20.01.43:601][ 73]LogTexture: Display: Texture (T_Workbench_C) did resize Source Size=2048x2048 Built Size=2048x2048
+[2026.11.30-20.01.43:601][ 73]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 4096x4096 now: 2048x2048 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_Workbench_C.T_Workbench_C]
+[2026.11.30-20.01.43:609][ 73]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_Workbench_C.T_Workbench_C (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.11.30-20.01.44:901][ 98]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.01.44:909][ 98]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.01.46:975][218]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.01.53:497][414]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.01.53:503][414]LogTexture: Display: Texture (T_Workbench_ARM) Enabled=1
+[2026.11.30-20.01.53:572][414]LogTexture: Display: Texture (T_Workbench_ARM) Resizing to <= 2048 Source Size=4096x4096 Built Size=4096x4096
+[2026.11.30-20.01.53:744][414]LogTexture: Display: Texture (T_Workbench_ARM) did resize Source Size=2048x2048 Built Size=2048x2048
+[2026.11.30-20.01.53:745][414]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 4096x4096 now: 2048x2048 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_Workbench_ARM.T_Workbench_ARM]
+[2026.11.30-20.01.53:751][414]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_Workbench_ARM.T_Workbench_ARM (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.11.30-20.01.54:578][419]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.01.54:614][419]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.01.55:897][478]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.02.03:822][764]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.02.03:830][764]LogTexture: Display: Texture (T_PropsSet_C) Enabled=1
+[2026.11.30-20.02.03:905][764]LogTexture: Display: Texture (T_PropsSet_C) Resizing to <= 2048 Source Size=4096x4096 Built Size=4096x4096
+[2026.11.30-20.02.04:076][764]LogTexture: Display: Texture (T_PropsSet_C) did resize Source Size=2048x2048 Built Size=2048x2048
+[2026.11.30-20.02.04:076][764]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 4096x4096 now: 2048x2048 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_PropsSet_C.T_PropsSet_C]
+[2026.11.30-20.02.04:082][764]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_PropsSet_C.T_PropsSet_C (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.11.30-20.02.05:501][795]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.02.05:509][795]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.02.16:812][466]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.02.22:825][631]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.02.22:831][631]LogTexture: Display: Texture (T_BrokenCar_N) Enabled=1
+[2026.11.30-20.02.22:905][631]LogTexture: Display: Texture (T_BrokenCar_N) Resizing to <= 4096 Source Size=10240x2048 Built Size=10240x2048
+[2026.11.30-20.02.23:323][631]LogTexture: Display: Texture (T_BrokenCar_N) did resize Source Size=2560x512 Built Size=2560x512
+[2026.11.30-20.02.23:323][631]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 10240x2048 now: 2560x512 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_BrokenCar_N.T_BrokenCar_N]
+[2026.11.30-20.02.23:327][631]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_BrokenCar_N.T_BrokenCar_N (TFO_BC5 VT, 512x512 x1x1x5) (Required Memory Estimate: 59.893941 MB), EncodeSpeed: Fast
+[2026.11.30-20.02.24:537][648]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.02.24:546][648]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.02.28:487][861]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.02.35:507][ 52]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.02.35:513][ 52]LogTexture: Display: Texture (T_BrokenCar_ARM) Enabled=1
+[2026.11.30-20.02.35:586][ 52]LogTexture: Display: Texture (T_BrokenCar_ARM) Resizing to <= 4096 Source Size=10240x2048 Built Size=10240x2048
+[2026.11.30-20.02.35:997][ 52]LogTexture: Display: Texture (T_BrokenCar_ARM) did resize Source Size=2560x512 Built Size=2560x512
+[2026.11.30-20.02.35:997][ 52]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 10240x2048 now: 2560x512 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_BrokenCar_ARM.T_BrokenCar_ARM]
+[2026.11.30-20.02.36:001][ 52]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_BrokenCar_ARM.T_BrokenCar_ARM (TFO_AutoDXT VT, 512x512 x1x1x5) (Required Memory Estimate: 28.575612 MB), EncodeSpeed: Fast
+[2026.11.30-20.02.38:107][103]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.02.38:115][103]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.02.41:144][229]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.02.49:991][510]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.02.49:996][510]LogTexture: Display: Texture (T_BrokenCar_C) Enabled=1
+[2026.11.30-20.02.50:069][510]LogTexture: Display: Texture (T_BrokenCar_C) Resizing to <= 4096 Source Size=10240x2048 Built Size=10240x2048
+[2026.11.30-20.02.50:584][510]LogTexture: Display: Texture (T_BrokenCar_C) did resize Source Size=2560x512 Built Size=2560x512
+[2026.11.30-20.02.50:584][510]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 10240x2048 now: 2560x512 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_BrokenCar_C.T_BrokenCar_C]
+[2026.11.30-20.02.50:588][510]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_BrokenCar_C.T_BrokenCar_C (TFO_AutoDXT VT, 512x512 x1x1x5) (Required Memory Estimate: 37.668599 MB), EncodeSpeed: Fast
+[2026.11.30-20.02.52:221][553]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.02.52:230][553]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.02.54:776][700]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.03.04:128][968]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.03.04:133][968]LogTexture: Display: Texture (T_PressMachine_ARM) Enabled=1
+[2026.11.30-20.03.04:218][968]LogTexture: Display: Texture (T_PressMachine_ARM) Resizing to <= 4096 Source Size=8192x2048 Built Size=8192x2048
+[2026.11.30-20.03.04:460][968]LogTexture: Display: Texture (T_PressMachine_ARM) did resize Source Size=4096x1024 Built Size=4096x1024
+[2026.11.30-20.03.04:460][968]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 8192x2048 now: 4096x1024 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_PressMachine_ARM.T_PressMachine_ARM]
+[2026.11.30-20.03.04:467][968]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_PressMachine_ARM.T_PressMachine_ARM (TFO_AutoDXT VT, 1024x1024 x1x1x4) (Required Memory Estimate: 55.66691 MB), EncodeSpeed: Fast
+[2026.11.30-20.03.05:795][987]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.03.05:809][987]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.03.10:218][143]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.03.10:616][143]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1662.893433
+[2026.11.30-20.03.10:842][153]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.30-20.03.10:842][153]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1663.096313, Update Interval: 312.462524
+[2026.11.30-20.03.17:939][350]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.03.17:945][350]LogTexture: Display: Texture (T_PressMachine_C) Enabled=1
+[2026.11.30-20.03.18:018][350]LogTexture: Display: Texture (T_PressMachine_C) Resizing to <= 4096 Source Size=8192x2048 Built Size=8192x2048
+[2026.11.30-20.03.18:283][350]LogTexture: Display: Texture (T_PressMachine_C) did resize Source Size=4096x1024 Built Size=4096x1024
+[2026.11.30-20.03.18:283][350]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 8192x2048 now: 4096x1024 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_PressMachine_C.T_PressMachine_C]
+[2026.11.30-20.03.18:289][350]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_PressMachine_C.T_PressMachine_C (TFO_AutoDXT VT, 1024x1024 x1x1x4) (Required Memory Estimate: 55.916666 MB), EncodeSpeed: Fast
+[2026.11.30-20.03.19:825][385]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.03.19:832][385]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.03.23:112][574]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.11.30-20.03.31:470][780]LogSlate: Window 'Texture Asset : Resize Source' being destroyed
+[2026.11.30-20.03.31:479][780]LogTexture: Display: Texture (T_PressMachine_N) Enabled=1
+[2026.11.30-20.03.31:569][780]LogTexture: Display: Texture (T_PressMachine_N) Resizing to <= 4096 Source Size=8192x2048 Built Size=8192x2048
+[2026.11.30-20.03.31:825][780]LogTexture: Display: Texture (T_PressMachine_N) did resize Source Size=4096x1024 Built Size=4096x1024
+[2026.11.30-20.03.31:825][780]LogTexture: Display: DoResizeTextureSource failed to preserve built size; was: 8192x2048 now: 4096x1024 on [Texture2D /Game/MafiaBarnPack/Textures/Props/T_PressMachine_N.T_PressMachine_N]
+[2026.11.30-20.03.31:831][780]LogTexture: Display: Building texture TwoD: /Game/MafiaBarnPack/Textures/Props/T_PressMachine_N.T_PressMachine_N (TFO_BC5 VT, 1024x1024 x1x1x4) (Required Memory Estimate: 85.540059 MB), EncodeSpeed: Fast
+[2026.11.30-20.03.33:991][826]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.03.34:003][826]LogSlate: Window 'Content Browser' being destroyed
+[2026.11.30-20.03.43:173][165]LogSlate: Window 'Statistics' being destroyed
+[2026.11.30-20.03.43:181][165]LogSlate: Window 'Statistics' being destroyed
